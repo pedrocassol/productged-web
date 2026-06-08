@@ -121,11 +121,3 @@ O arquivo sera gerado em:
 ```text
 target/gestao-produtos.war
 ```
-
-## Observacoes
-
-Este projeto tem finalidade academica e foi desenvolvido como parte das atividades da disciplina de **Programacao Orientada a Objetos para Web I**.
-
-## Autor
-
-Desenvolvido em aula, junto com o professor.
